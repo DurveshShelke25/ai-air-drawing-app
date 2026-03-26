@@ -23,15 +23,3 @@ python app.py
 
 Open:
 http://127.0.0.1:5000/
-
-👨‍💻 Author
-
-Durvesh Shelke
-
-
----
-
-# 📦 Step 4: Create `requirements.txt`
-
-```bash
-pip freeze > requirements.txt
