@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Air Drawing App</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 2.5rem;
+        }
+
+        p {
+            color: #ccc;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .video-box {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+            margin-top: 20px;
+        }
+
+        img {
+            width: 800px;
+            max-width: 90%;
+        }
+
+        .controls {
+            margin-top: 20px;
+        }
+
+        button {
+            background: #ff6b6b;
+            border: none;
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 10px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ff4757;
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎨 AI Air Drawing App</h1>
+    <p>Draw in the air using hand gestures ✋ | Powered by AI</p>
+</header>
+
+<div class="container">
+
+    <div class="video-box">
+        <img src="/video">
+    </div>
+
+    <div class="controls">
+        <button onclick="alert('Press C in window to clear drawing')">Clear Info</button>
+        <button onclick="alert('Use index finger to draw, two fingers to erase')">How to Use</button>
+    </div>
+
+</div>
+
+<footer>
+    Made by Durvesh Shelke 🚀
+</footer>
+
+</body>
+</html>
